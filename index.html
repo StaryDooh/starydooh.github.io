@@ -3,90 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Programy StaryDooh – darmowe programy edukacyjne i narzędzia dla Windows</title>
-  <meta name="description" content="Darmowe programy dla szkoły i domu: gry edukacyjne, prosty edytor tekstu dla dzieci oraz edytory HTML/CSS i Python do nauki programowania. Pobierz najnowszą wersję z GitHub.">
+  <title>Programy StaryDooh – darmowe gry i programy do nauki dla Windows</title>
+  <meta name="description" content="Darmowe programy dla szkoły i domu: gry dla dzieci (labirynt, tabliczka mnożenia, drużynowa gra 3D w sieci LAN), edytor tekstu dla klas 1–3 oraz edytory HTML/CSS i Pythona do nauki programowania.">
   <link rel="canonical" href="https://starydooh.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Programy StaryDooh">
-  <meta property="og:description" content="Darmowe programy edukacyjne i narzędzia dla Windows.">
+  <meta property="og:description" content="Darmowe gry i programy do nauki dla Windows.">
   <meta property="og:url" content="https://starydooh.github.io/">
+  <meta name="theme-color" content="#e8642a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="naglowek">
+  <header class="hero">
     <div class="kontener">
       <h1>Programy StaryDooh</h1>
-      <p class="podtytul">Darmowe programy edukacyjne i narzędzia dla Windows. Kod źródłowy na <a href="https://github.com/StaryDooh">GitHub</a>.</p>
+      <p>Darmowe programy dla szkoły i domu – gry dla dzieci i całej rodziny oraz proste edytory do nauki. Wszystkie dla Windows, z kodem źródłowym na <a href="https://github.com/StaryDooh">GitHub</a>.</p>
       <label class="szukaj">
         <span class="ukryty">Szukaj programu</span>
-        <input type="search" id="szukaj" placeholder="Szukaj programu, np. edytor, gra, labirynt…" autocomplete="off">
+        <input type="search" id="szukaj" placeholder="Szukaj programu, np. python, gra, mnożenie…" autocomplete="off">
       </label>
     </div>
   </header>
 
   <main class="kontener">
-    <ul class="karty" id="lista">
+    <section class="grupa" aria-labelledby="g-gry">
+      <h2 id="g-gry">🎮 Gry</h2>
+      <ul class="karty">
+<!-- Jeden program = jeden blok <li class="karta">. Skopiuj blok, aby dodać kolejny. -->
+        <li class="karta" style="--kolor: #ef6f4f" data-szukaj="gra labirynt żółw żółwik krab pies piesek dzieci rodzina zręcznościowa">
+          <div class="karta-gora">
+            <span class="ikona" aria-hidden="true">🐢</span>
+            <h3><a href="programy/labiryntol.html">LabiryntOL</a></h3>
+          </div>
+          <p>Gra zręcznościowa dla całej rodziny: pomóż żółwikowi uciec z labiryntu, zanim złapie go krab. Labirynt jest losowany przy każdej grze, a kolejne poziomy są coraz trudniejsze.</p>
+          <ul class="tagi"><li>gra</li><li>dla całej rodziny</li><li>Windows</li></ul>
+          <div class="przyciski">
+            <a class="btn btn-glowny" href="https://github.com/StaryDooh/LabiryntOL/releases/latest">⬇ Pobierz</a>
+            <a class="btn" href="programy/labiryntol.html">Szczegóły</a>
+          </div>
+        </li>
+        <li class="karta" style="--kolor: #d9466f" data-szukaj="tabliczka mnożenia mnożenie matematyka strzelanka strzelnica gra szkoła dzieci rekordy armatka">
+          <div class="karta-gora">
+            <span class="ikona" aria-hidden="true">🎯</span>
+            <h3><a href="programy/mktabliczka.html">mkTabliczka</a></h3>
+          </div>
+          <p>Tabliczka mnożenia dla dzieci w formie strzelanki: zestrzel kulkę z prawidłowym wynikiem, zanim spadnie. Cztery poziomy trudności i tabela rekordów.</p>
+          <ul class="tagi"><li>gra</li><li>matematyka</li><li>szkoła podstawowa</li></ul>
+          <div class="przyciski">
+            <a class="btn btn-glowny" href="https://github.com/StaryDooh/mkTabliczka/releases/latest">⬇ Pobierz</a>
+            <a class="btn" href="programy/mktabliczka.html">Szczegóły</a>
+          </div>
+        </li>
+        <li class="karta" style="--kolor: #b8742a" data-szukaj="miśki misie miś gra 3d lan sieć lokalna drużyny flaga ctf boty mapy edytor map fps miśkillerzy multiplayer">
+          <div class="karta-gora">
+            <span class="ikona" aria-hidden="true">🐻</span>
+            <h3><a href="programy/miskill.html">Miśki LL</a></h3>
+          </div>
+          <p>Drużynowa gra 3D dla dzieci w sieci lokalnej: misie brunatne kontra misie polarne w trybie zdobywania flagi. Boty do gry w pojedynkę i edytor własnych map.</p>
+          <ul class="tagi"><li>gra</li><li>3D</li><li>sieć LAN</li></ul>
+          <div class="przyciski">
+            <a class="btn btn-glowny" href="https://github.com/StaryDooh/MiskiLL/releases/latest">⬇ Pobierz</a>
+            <a class="btn" href="programy/miskill.html">Szczegóły</a>
+          </div>
+        </li>
+      </ul>
+    </section>
 
-      <!-- ===== Jeden program = jeden blok <li>. Skopiuj blok, aby dodać kolejny. ===== -->
-      <li class="karta" data-szukaj="gra labirynt żółw krab pies dzieci pygame">
-        <h2><a href="programy/labiryntol.html">LabiryntOL</a></h2>
-        <p>Gra dla dzieci: poprowadź żółwika przez labirynt do wyjścia i uciekaj przed krabami. Piesek pomocnik potrafi zatrzymać kraby.</p>
-        <ul class="tagi"><li>gra</li><li>dla dzieci</li><li>Windows</li></ul>
-        <div class="przyciski">
-          <a class="btn btn-glowny" href="https://github.com/StaryDooh/LabiryntOL/releases/latest">Pobierz najnowszą wersję</a>
-          <a class="btn" href="programy/labiryntol.html">Szczegóły</a>
-        </div>
-      </li>
+    <section class="grupa" aria-labelledby="g-edytory">
+      <h2 id="g-edytory">🛠️ Edytory do nauki</h2>
+      <ul class="karty">
+<!-- Jeden program = jeden blok <li class="karta">. Skopiuj blok, aby dodać kolejny. -->
+        <li class="karta" style="--kolor: #e39a12" data-szukaj="edytor tekstu dzieci szkoła klasy 1-3 nauka pisania formatowanie odt pdf html mked">
+          <div class="karta-gora">
+            <span class="ikona" aria-hidden="true">✍️</span>
+            <h3><a href="programy/mkedytor.html">mkEdytor</a></h3>
+          </div>
+          <p>Prosty edytor tekstu służący do nauki formatowania tekstu w klasach 1–3 szkoły podstawowej. Prosty pasek narzędziowy przed przejściem do zaawansowanych edytorów.</p>
+          <ul class="tagi"><li>edukacja</li><li>klasy 1–3</li><li>wolne oprogramowanie</li></ul>
+          <div class="przyciski">
+            <a class="btn btn-glowny" href="https://github.com/StaryDooh/mkEdytor/releases/latest">⬇ Pobierz</a>
+            <a class="btn" href="programy/mkedytor.html">Szczegóły</a>
+          </div>
+        </li>
+        <li class="karta" style="--kolor: #f07c1e" data-szukaj="edytor html css strony www kod kolorowanie składni nauka programowania informatyka tagi snippety">
+          <div class="karta-gora">
+            <span class="ikona" aria-hidden="true">🌐</span>
+            <h3><a href="programy/mkhtml.html">mkHTML</a></h3>
+          </div>
+          <p>Lekki edytor HTML i CSS po polsku: kolorowanie składni, zakładki, rozwijanie tagów klawiszem Tab i podgląd strony w przeglądarce (F5).</p>
+          <ul class="tagi"><li>programowanie</li><li>HTML/CSS</li><li>szkoła</li></ul>
+          <div class="przyciski">
+            <a class="btn btn-glowny" href="https://github.com/StaryDooh/mkHTML/releases/latest">⬇ Pobierz</a>
+            <a class="btn" href="programy/mkhtml.html">Szczegóły</a>
+          </div>
+        </li>
+        <li class="karta" style="--kolor: #b5532f" data-szukaj="edytor python pythona programowanie kod uczniowie nauka programowania informatyka mkpyedek pyedek zmij żmij classroom gmail">
+          <div class="karta-gora">
+            <span class="ikona" aria-hidden="true">🐍</span>
+            <h3><a href="programy/mkzmij.html">mkŻmij</a></h3>
+          </div>
+          <p>Edytor Pythona dla początkujących (dawniej mkPyEdek): podpowiedzi kodu, sprawdzanie składni, uruchamianie klawiszem F5 i wysyłanie kodu nauczycielowi przez Classroom lub Gmail.</p>
+          <ul class="tagi"><li>programowanie</li><li>Python</li><li>wolne oprogramowanie</li></ul>
+          <div class="przyciski">
+            <a class="btn btn-glowny" href="https://github.com/StaryDooh/mkZmij/releases/latest">⬇ Pobierz</a>
+            <a class="btn" href="programy/mkzmij.html">Szczegóły</a>
+          </div>
+        </li>
+      </ul>
+    </section>
 
-      <li class="karta" data-szukaj="tabliczka mnożenia mnożenie matematyka strzelnica gra szkoła dzieci rekordy">
-        <h2><a href="programy/mktabliczka.html">mkTabliczka</a></h2>
-        <p>mkTabliczka – Tabliczka mnożenia - nauka dla dzieci. Gra w formie strzelanki, ćwicząca tabliczkę mnożenia na różnych poziomach.</p>
-        <ul class="tagi"><li>gra</li><li>matematyka</li><li>Windows</li></ul>
-        <div class="przyciski">
-          <a class="btn btn-glowny" href="https://github.com/StaryDooh/mkTabliczka/releases/latest">Pobierz najnowszą wersję</a>
-          <a class="btn" href="programy/mktabliczka.html">Szczegóły</a>
-        </div>
-      </li>
-
-      <li class="karta" data-szukaj="edytor tekstu dzieci szkoła klasy 1-3 nauka pisania odt pdf mked">
-        <h2><a href="programy/mkedytor.html">mkEdytor</a></h2>
-        <p>Prosty edytor tekstu służący do nauki formatowania tekstu w klasach 1–3 szkoły podstawowej. Prosty pasek narzędziowy przed przejściem do zaawansowanych edytorów.</p>
-        <ul class="tagi"><li>edukacja</li><li>klasy 1–3</li><li>Windows</li></ul>
-        <div class="przyciski">
-          <a class="btn btn-glowny" href="https://github.com/StaryDooh/mkEdytor/releases/latest">Pobierz najnowszą wersję</a>
-          <a class="btn" href="programy/mkedytor.html">Szczegóły</a>
-        </div>
-      </li>
-
-      <li class="karta" data-szukaj="edytor html css strony www kod podświetlanie składni nauka programowania informatyka">
-        <h2><a href="programy/mkhtml.html">mkHTML</a></h2>
-        <p>Edytor HTML i CSS z podświetlaniem składni, zakładkami, motywami i podglądem strony w przeglądarce.</p>
-        <ul class="tagi"><li>programowanie</li><li>HTML/CSS</li><li>Windows</li></ul>
-        <div class="przyciski">
-          <a class="btn btn-glowny" href="https://github.com/StaryDooh/mkHTML/releases/latest">Pobierz najnowszą wersję</a>
-          <a class="btn" href="programy/mkhtml.html">Szczegóły</a>
-        </div>
-      </li>
-
-      <li class="karta" data-szukaj="edytor python programowanie kod uczniowie nauka programowania informatyka">
-        <h2><a href="programy/mkpyedek.html">mkPyEdek</a></h2>
-        <p>Prosty edytor kodu w Pythonie dla uczniów – pisanie i uruchamianie programów w jednym oknie.</p>
-        <ul class="tagi"><li>programowanie</li><li>Python</li><li>Windows</li></ul>
-        <div class="przyciski">
-          <a class="btn btn-glowny" href="https://github.com/StaryDooh/mkPyEdek/releases/latest">Pobierz najnowszą wersję</a>
-          <a class="btn" href="programy/mkpyedek.html">Szczegóły</a>
-        </div>
-      </li>
-
-      <!-- ===== koniec listy programów ===== -->
-
-    </ul>
-    <p class="brak-wynikow" id="brak" hidden>Nie znaleziono programu o tej nazwie.</p>
+    <p class="brak-wynikow" id="brak" hidden>Nie znaleziono programu o tej nazwie 🙁</p>
   </main>
 
   <footer class="stopka">
     <div class="kontener">
-      <p>Programy są darmowe (freeware) i udostępniane w obecnej postaci. © StaryDooh · <a href="https://github.com/StaryDooh">github.com/StaryDooh</a></p>
+      <p>Programy są darmowe i udostępniane w obecnej postaci. © Krzysztof Markowski (StaryDooh) · <a href="https://github.com/StaryDooh">GitHub</a> · <a href="https://www.youtube.com/@StaryDooh">YouTube</a></p>
     </div>
   </footer>
 

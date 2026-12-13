@@ -3,76 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>mkTabliczka – Strzelnica „Mnożenie” – gra do nauki tabliczki mnożenia | Programy StaryDooh</title>
-  <meta name="description" content="mkTabliczka (Strzelnica „Mnożenie”) – darmowa gra na Windows do ćwiczenia tabliczki mnożenia w szkole i w domu.">
+  <title>mkTabliczka – tabliczka mnożenia w formie strzelanki | Programy StaryDooh</title>
+  <meta name="description" content="mkTabliczka – darmowa gra na Windows do ćwiczenia tabliczki mnożenia: zestrzel kulkę z prawidłowym wynikiem. Poziomy trudności i tabela rekordów.">
   <link rel="canonical" href="https://starydooh.github.io/programy/mktabliczka.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="mkTabliczka">
-  <meta property="og:description" content="mkTabliczka (Strzelnica „Mnożenie”) – darmowa gra na Windows do ćwiczenia tabliczki mnożenia w szkole i w domu.">
+  <meta property="og:description" content="mkTabliczka – darmowa gra na Windows do ćwiczenia tabliczki mnożenia: zestrzel kulkę z prawidłowym wynikiem. Poziomy trudności i tabela rekordów.">
   <meta property="og:url" content="https://starydooh.github.io/programy/mktabliczka.html">
+  <meta name="theme-color" content="#e8642a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "mkTabliczka",
-    "description": "mkTabliczka (Strzelnica „Mnożenie”) – darmowa gra na Windows do ćwiczenia tabliczki mnożenia w szkole i w domu.",
-    "operatingSystem": "Windows",
+    "description": "mkTabliczka – darmowa gra na Windows do ćwiczenia tabliczki mnożenia: zestrzel kulkę z prawidłowym wynikiem. Poziomy trudności i tabela rekordów.",
+    "operatingSystem": "Windows 10, Windows 11",
     "applicationCategory": "GameApplication",
+    "inLanguage": "pl",
+    "isAccessibleForFree": true,
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PLN" },
     "downloadUrl": "https://github.com/StaryDooh/mkTabliczka/releases/latest",
     "url": "https://starydooh.github.io/programy/mktabliczka.html",
-    "author": { "@type": "Person", "name": "StaryDooh" }
+    "author": [{"@type": "Person", "name": "Krzysztof Markowski"}]
   }
   </script>
 </head>
-<body>
-  <header class="naglowek naglowek-maly">
+<body style="--kolor: #d9466f">
+  <header class="hero hero-maly">
     <div class="kontener">
       <a class="powrot" href="../">← Wszystkie programy</a>
+      <div class="program-gora">
+        <div class="program-tytul">
+          <span class="ikona" aria-hidden="true">🎯</span>
+          <div>
+            <h1>mkTabliczka</h1>
+            <p>Tabliczka mnożenia w formie strzelanki dla uczniów szkoły podstawowej.</p>
+          </div>
+        </div>
+        <div class="pobieranie">
+          <a class="btn btn-glowny btn-duzy" id="pobierz" href="https://github.com/StaryDooh/mkTabliczka/releases/latest">⬇ Pobierz najnowszą wersję</a>
+          <small id="pobierz-opis">Windows 10/11 · za darmo</small>
+        </div>
+      </div>
     </div>
   </header>
 
   <!-- data-repo = dokładna nazwa repozytorium na GitHub.
        data-pobierz (opcjonalnie) = link do pobrania, gdy repozytorium nie ma jeszcze wydań (Releases). -->
   <main class="kontener" data-repo="mkTabliczka">
-    <section class="program-gora">
-      <div>
-        <h1>mkTabliczka</h1>
-        <p class="lead">mkTabliczka to strzelnica „Mnożenie” – darmowa gra, w której uczniowie ćwiczą tabliczkę mnożenia. Najlepsze wyniki trafiają do tabeli rekordów wspólnej dla wszystkich użytkowników danego komputera, więc w pracowni szkolnej można rywalizować z całą klasą.</p>
-      </div>
-      <div class="pobieranie">
-        <a class="btn btn-glowny btn-duzy" id="pobierz" href="https://github.com/StaryDooh/mkTabliczka/releases/latest">Pobierz najnowszą wersję</a>
-        <small id="pobierz-opis">Windows · za darmo</small>
-      </div>
+    <section class="panel">
+      <p class="lead">mkTabliczka to darmowa gra edukacyjna do ćwiczenia tabliczki mnożenia. Na armatce pojawia się działanie, a z góry spadają kulki z liczbami – trzeba zestrzelić tę z prawidłowym wynikiem. Gra stopniowo przyspiesza i wprowadza trudniejsze działania, a po pomyłce pokazuje prawidłowe równanie do zapamiętania. Tabela 10 najlepszych wyników jest wspólna dla wszystkich użytkowników komputera, więc świetnie sprawdza się w szkolnej pracowni.</p>
     </section>
 
-    <dl class="info">
+    <dl class="panel info">
       <div><dt>Wersja</dt><dd id="wersja">…</dd></div>
       <div><dt>Data wydania</dt><dd id="data-wydania">…</dd></div>
       <div><dt>Ostatnia zmiana</dt><dd id="aktualizacja">…</dd></div>
       <div><dt>Licencja</dt><dd id="licencja">freeware</dd></div>
     </dl>
-    <ul class="tagi" id="tematy"></ul>
+    <ul class="tagi tagi-repo" id="tematy"></ul>
 
-    <section class="nowosci" id="nowosci" hidden>
+    <section class="panel wskazowka">
+      <p><strong>Komunikat „System Windows ochronił komputer”?</strong> Instalator nie ma podpisu cyfrowego, więc filtr SmartScreen może wyświetlić ostrzeżenie. Kliknij <em>Więcej informacji</em>, a potem <em>Uruchom mimo to</em>.</p>
+    </section>
+
+    <section class="panel nowosci" id="nowosci" hidden>
       <h2>Co nowego w tej wersji</h2>
       <pre id="nowosci-tekst"></pre>
     </section>
 
-    <section>
+    <section class="panel">
       <h2>Opis programu</h2>
       <article class="readme" id="readme">
         <p class="ladowanie">Wczytuję opis z GitHub…</p>
         <noscript><p>Pełny opis znajdziesz na <a href="https://github.com/StaryDooh/mkTabliczka">GitHub</a>.</p></noscript>
       </article>
-      <p><a id="link-github" href="https://github.com/StaryDooh/mkTabliczka">Kod źródłowy na GitHub →</a></p>
+      <p><a id="link-github" href="https://github.com/StaryDooh/mkTabliczka">Kod źródłowy i zgłaszanie błędów na GitHub →</a></p>
     </section>
   </main>
 
   <footer class="stopka">
     <div class="kontener">
-      <p>Programy są darmowe (freeware) i udostępniane w obecnej postaci. © StaryDooh</p>
+      <p>Programy są darmowe i udostępniane w obecnej postaci. © Krzysztof Markowski (StaryDooh) · <a href="https://github.com/StaryDooh">GitHub</a> · <a href="https://www.youtube.com/@StaryDooh">YouTube</a></p>
     </div>
   </footer>
 

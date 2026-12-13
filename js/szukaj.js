@@ -2,11 +2,12 @@
 (() => {
   'use strict';
   const pole = document.getElementById('szukaj');
-  const karty = [...document.querySelectorAll('#lista > .karta')];
-  const brak = document.getElementById('brak');
   if (!pole) return;
+  const karty = [...document.querySelectorAll('.karta')];
+  const grupy = [...document.querySelectorAll('.grupa')];
+  const brak = document.getElementById('brak');
 
-  // Usuwa polskie znaki, żeby "zolw" znajdował "żółw".
+  // Usuwa polskie znaki, żeby "zolw" znajdował "żółw", a "zmij" – "Żmij".
   const normalizuj = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l');
   const teksty = karty.map(k => normalizuj(k.textContent + ' ' + (k.dataset.szukaj || '')));
 
@@ -18,6 +19,8 @@
       k.hidden = !pasuje;
       if (pasuje) widoczne++;
     });
+    // Ukryj nagłówek grupy, gdy żaden jej program nie pasuje.
+    grupy.forEach(g => { g.hidden = !g.querySelector('.karta:not([hidden])'); });
     brak.hidden = widoczne > 0;
   });
 })();

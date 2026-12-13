@@ -3,76 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LabiryntOL – gra labirynt dla dzieci | Programy StaryDooh</title>
-  <meta name="description" content="LabiryntOL – darmowa gra dla dzieci na Windows: poprowadź żółwika przez labirynt i uciekaj przed krabami.">
+  <title>LabiryntOL – gra zręcznościowa dla całej rodziny | Programy StaryDooh</title>
+  <meta name="description" content="LabiryntOL – darmowa gra dla całej rodziny na Windows: pomóż żółwikowi uciec z labiryntu przed krabami. Losowe labirynty i coraz trudniejsze poziomy.">
   <link rel="canonical" href="https://starydooh.github.io/programy/labiryntol.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LabiryntOL">
-  <meta property="og:description" content="LabiryntOL – darmowa gra dla dzieci na Windows: poprowadź żółwika przez labirynt i uciekaj przed krabami.">
+  <meta property="og:description" content="LabiryntOL – darmowa gra dla całej rodziny na Windows: pomóż żółwikowi uciec z labiryntu przed krabami. Losowe labirynty i coraz trudniejsze poziomy.">
   <meta property="og:url" content="https://starydooh.github.io/programy/labiryntol.html">
+  <meta name="theme-color" content="#e8642a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "LabiryntOL",
-    "description": "LabiryntOL – darmowa gra dla dzieci na Windows: poprowadź żółwika przez labirynt i uciekaj przed krabami.",
-    "operatingSystem": "Windows",
+    "description": "LabiryntOL – darmowa gra dla całej rodziny na Windows: pomóż żółwikowi uciec z labiryntu przed krabami. Losowe labirynty i coraz trudniejsze poziomy.",
+    "operatingSystem": "Windows 10, Windows 11",
     "applicationCategory": "GameApplication",
+    "inLanguage": "pl",
+    "isAccessibleForFree": true,
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PLN" },
     "downloadUrl": "https://github.com/StaryDooh/LabiryntOL/releases/latest",
     "url": "https://starydooh.github.io/programy/labiryntol.html",
-    "author": [{ "@type": "Person", "name": "Aleksander Markowski" }, { "@type": "Person", "name": "Krzysztof Markowski" }]
+    "author": [{"@type": "Person", "name": "Aleksander Markowski"}, {"@type": "Person", "name": "Krzysztof Markowski"}]
   }
   </script>
 </head>
-<body>
-  <header class="naglowek naglowek-maly">
+<body style="--kolor: #ef6f4f">
+  <header class="hero hero-maly">
     <div class="kontener">
       <a class="powrot" href="../">← Wszystkie programy</a>
+      <div class="program-gora">
+        <div class="program-tytul">
+          <span class="ikona" aria-hidden="true">🐢</span>
+          <div>
+            <h1>LabiryntOL</h1>
+            <p>Pomóż żółwikowi uciec z labiryntu, zanim złapie go krab!</p>
+          </div>
+        </div>
+        <div class="pobieranie">
+          <a class="btn btn-glowny btn-duzy" id="pobierz" href="https://github.com/StaryDooh/LabiryntOL/releases/latest">⬇ Pobierz najnowszą wersję</a>
+          <small id="pobierz-opis">Windows 10/11 · za darmo</small>
+        </div>
+      </div>
     </div>
   </header>
 
   <!-- data-repo = dokładna nazwa repozytorium na GitHub.
        data-pobierz (opcjonalnie) = link do pobrania, gdy repozytorium nie ma jeszcze wydań (Releases). -->
   <main class="kontener" data-repo="LabiryntOL">
-    <section class="program-gora">
-      <div>
-        <h1>LabiryntOL</h1>
-        <p class="lead">LabiryntOL to darmowa gra zręcznościowa dla dzieci. Gracz prowadzi żółwika (strzałki lub WASD) przez labirynt do wyjścia, a w pogoń ruszają kraby – co 15 sekund pojawia się nowy. Spacją można zostawić pieska, który zatrzymuje kraby.</p>
-      </div>
-      <div class="pobieranie">
-        <a class="btn btn-glowny btn-duzy" id="pobierz" href="https://github.com/StaryDooh/LabiryntOL/releases/latest">Pobierz najnowszą wersję</a>
-        <small id="pobierz-opis">Windows · za darmo</small>
-      </div>
+    <section class="panel">
+      <p class="lead">LabiryntOL to darmowa gra zręcznościowa autorstwa Aleksandra i Krzysztofa Markowskich. Sterujesz żółwikiem, który musi dotrzeć do wyjścia z labiryntu widzianego z góry, a w pościg ruszają kraby – zawsze najkrótszą drogą. Labirynt jest losowany przy każdej grze, co jakiś czas pojawia się kolejny krab, a w opałach pomaga piesek, który zatrzymuje kraby na kilka sekund. Każdy kolejny poziom jest trochę trudniejszy.</p>
     </section>
 
-    <dl class="info">
+    <dl class="panel info">
       <div><dt>Wersja</dt><dd id="wersja">…</dd></div>
       <div><dt>Data wydania</dt><dd id="data-wydania">…</dd></div>
       <div><dt>Ostatnia zmiana</dt><dd id="aktualizacja">…</dd></div>
       <div><dt>Licencja</dt><dd id="licencja">freeware</dd></div>
     </dl>
-    <ul class="tagi" id="tematy"></ul>
+    <ul class="tagi tagi-repo" id="tematy"></ul>
 
-    <section class="nowosci" id="nowosci" hidden>
+    <section class="panel wskazowka">
+      <p><strong>Komunikat „System Windows ochronił komputer”?</strong> Instalator nie ma podpisu cyfrowego, więc filtr SmartScreen może wyświetlić ostrzeżenie. Kliknij <em>Więcej informacji</em>, a potem <em>Uruchom mimo to</em>.</p>
+    </section>
+
+    <section class="panel nowosci" id="nowosci" hidden>
       <h2>Co nowego w tej wersji</h2>
       <pre id="nowosci-tekst"></pre>
     </section>
 
-    <section>
+    <section class="panel">
       <h2>Opis programu</h2>
       <article class="readme" id="readme">
         <p class="ladowanie">Wczytuję opis z GitHub…</p>
         <noscript><p>Pełny opis znajdziesz na <a href="https://github.com/StaryDooh/LabiryntOL">GitHub</a>.</p></noscript>
       </article>
-      <p><a id="link-github" href="https://github.com/StaryDooh/LabiryntOL">Kod źródłowy na GitHub →</a></p>
+      <p><a id="link-github" href="https://github.com/StaryDooh/LabiryntOL">Kod źródłowy i zgłaszanie błędów na GitHub →</a></p>
     </section>
   </main>
 
   <footer class="stopka">
     <div class="kontener">
-      <p>Programy są darmowe (freeware) i udostępniane w obecnej postaci. © StaryDooh</p>
+      <p>Programy są darmowe i udostępniane w obecnej postaci. © Krzysztof Markowski (StaryDooh) · <a href="https://github.com/StaryDooh">GitHub</a> · <a href="https://www.youtube.com/@StaryDooh">YouTube</a></p>
     </div>
   </footer>
 
